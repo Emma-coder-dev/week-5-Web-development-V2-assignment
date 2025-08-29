@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mastering JavaScript Fundamentals</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <meta name="description" content="Assignment: Variables, Conditionals, Functions, Loops, and DOM Manipulation in JavaScript.">
+  <meta name="color-scheme" content="light dark">
+</head>
+<body>
+  <header class="container">
+    <h1>Mastering JavaScript Fundamentals</h1>
+    <p class="subtitle">Variables · Conditionals · Functions · Loops · DOM</p>
+    <button id="themeToggle" class="btn">Toggle Theme</button>
+  </header>
+
+  <main class="container">
+    <!-- Part 1: JavaScript Basics -->
+    <section id="part1" class="card">
+      <h2>Part 1: JavaScript Basics</h2>
+      <p>Enter your details to see conditionals and operators in action.</p>
+      <form id="basicsForm" class="grid">
+        <label>
+          Name
+          <input id="nameInput" type="text" placeholder="e.g. Ada Lovelace" required>
+        </label>
+        <label>
+          Age
+          <input id="ageInput" type="number" min="0" placeholder="e.g. 21" required>
+        </label>
+        <label>
+          Favorite Number
+          <input id="favNumInput" type="number" placeholder="e.g. 7" required>
+        </label>
+        <button class="btn" type="submit">Submit</button>
+      </form>
+      <div id="basicsOutput" class="output" aria-live="polite"></div>
+    </section>
+
+    <!-- Part 2: Functions -->
+    <section id="part2" class="card">
+      <h2>Part 2: JavaScript Functions</h2>
+      <div class="grid">
+        <div>
+          <h3>Calculate Total</h3>
+          <p>Enter numbers separated by commas.</p>
+          <input id="numbersInput" type="text" placeholder="e.g. 5, 10, 2.5">
+          <button id="calcTotalBtn" class="btn" type="button">Calculate</button>
+          <div id="totalOutput" class="output" aria-live="polite"></div>
+        </div>
+        <div>
+          <h3>Format Title Case</h3>
+          <input id="titleInput" type="text" placeholder="e.g. hello world from javascript">
+          <button id="formatTitleBtn" class="btn" type="button">Format</button>
+          <div id="titleOutput" class="output" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Part 3: Loops -->
+    <section id="part3" class="card">
+      <h2>Part 3: Loops</h2>
+      <div class="grid">
+        <div>
+          <h3>Array Iteration (forEach)</h3>
+          <button id="renderTopicsBtn" class="btn" type="button">Render Topics</button>
+          <ul id="topicsList" class="list"></ul>
+        </div>
+        <div>
+          <h3>Countdown (for loop)</h3>
+          <button id="startCountdownBtn" class="btn" type="button">Start 5→0</button>
+          <div id="countdownOutput" class="output" aria-live="polite"></div>
+        </div>
+        <div>
+          <h3>While Loop Demo</h3>
+          <button id="whileDemoBtn" class="btn" type="button">Generate ★ Pattern</button>
+          <pre id="whileOutput" class="code"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Part 4: DOM Manipulation -->
+    <section id="part4" class="card">
+      <h2>Part 4: DOM Manipulation</h2>
+      <div class="grid">
+        <div>
+          <h3>Toggle Visibility</h3>
+          <button id="toggleBoxBtn" class="btn" type="button">Toggle Box</button>
+          <div id="toggleBox" class="box">I can be shown or hidden.</div>
+        </div>
+        <div>
+          <h3>Create Elements</h3>
+          <input id="newItemInput" type="text" placeholder="New item text">
+          <button id="addItemBtn" class="btn" type="button">Add Item</button>
+          <ul id="dynamicList" class="list"></ul>
+        </div>
+        <div>
+          <h3>Change Text on Click</h3>
+          <button id="changeTextBtn" class="btn" type="button">Change Below Text</button>
+          <p id="changeTextTarget">This text will change when you click the button.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container muted">
+    <p>Built with ❤️ using vanilla JavaScript.</p>
+  </footer>
+</body>
+</html>
+
+
