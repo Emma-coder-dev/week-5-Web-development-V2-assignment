@@ -1,4 +1,4 @@
-# Mastering JavaScript Fundamentals
+# week-5-Web-development-V2-assignment# Mastering JavaScript Fundamentals
 
 A small project demonstrating core JavaScript concepts: variables, conditionals, functions, loops, and DOM manipulation.
 
